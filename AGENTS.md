@@ -1,8 +1,6 @@
 # AGENTS.md
 
-This file provides guidance to AI coding agents (Claude Code, etc.) when working with code in this repository. CLAUDE.md is a symlink to this file.
-
-This AGPL-3.0 licensed repository holds the CocoaPods specification for the `Ultralytics` pod, which vends the prebuilt `Ultralytics.xcframework` client for computer vision models hosted on the Ultralytics Platform. `Ultralytics.podspec` is the only shipped artifact: it pins a version and points at the matching `Ultralytics.xcframework.zip` GitHub release asset in this repository, so releasing a new pod version means uploading the zip to a release tag and bumping `s.version` to match.
+This repo holds only `Ultralytics.podspec`, which vends a prebuilt `Ultralytics.xcframework` (a Platform/HUB client, not on-device inference) from this repo's GitHub releases.
 
 ## Core Principles (CRITICAL)
 
@@ -27,3 +25,17 @@ After opening a PR:
 3. Hand off or merge only on a clean final pass: one cold full-diff review returning LGTM with no findings, on a head that is still live at merge time.
 4. Never fight other commits: Ultralytics Actions pushes auto-format and header commits, and multiple users may work on the same PR. `git pull --rebase` before pushing; never reset or revert commits you did not author.
 5. After the PR merges, clean up: remove local worktrees and branches for it, then `git checkout main && git pull`.
+
+## Commands
+
+- `pod spec lint Ultralytics.podspec --quick` validates the spec. CI (`format.yml`) runs only Prettier, codespell, and lychee.
+
+## Conventions
+
+- `s.version` must equal the release tag in the `s.source` URL, and that release must carry `Ultralytics.xcframework.zip`.
+- The framework sources and build script are not in this repo (`Ultralytics/`, `Ultralytics.xcodeproj/`, and `GenerateXCFramework.sh` are gitignored).
+- `s.license` is `Commercial` for the binary while the repo is AGPL-3.0; this is intentional.
+
+## Pitfalls
+
+- CocoaPods trunk is read-only, so `0.0.19` is the final published version: podspec edits here no longer reach `pod 'Ultralytics'` users.

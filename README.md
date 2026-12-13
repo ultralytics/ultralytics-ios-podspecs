@@ -11,7 +11,7 @@ Welcome to Ultralytics iOS Podspecs! Whether you're an iOS developer looking to 
 
 ## 🚦 Getting Started
 
-To begin, you'll need to have CocoaPods installed on your machine. CocoaPods is a dependency manager for [Swift](https://www.swift.org/) and [Objective-C](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html) Cocoa projects. It hosts over 82 thousand libraries and is used in over 3 million apps. If you haven't installed CocoaPods yet, visit the official [Getting Started guide](https://guides.cocoapods.org/using/getting-started.html) and follow the instructions there.
+To begin, you'll need to have CocoaPods installed on your machine. CocoaPods is a dependency manager for [Swift](https://www.swift.org/) and [Objective-C](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html) Cocoa projects. It hosts over 109 thousand libraries and is used in over 3 million apps. If you haven't installed CocoaPods yet, visit the official [Getting Started guide](https://guides.cocoapods.org/using/getting-started.html) and follow the instructions there.
 
 Once CocoaPods is installed, you can proceed with adding Ultralytics to your project by following these steps:
 
