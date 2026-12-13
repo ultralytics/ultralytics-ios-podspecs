@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repo holds only `Ultralytics.podspec`, which vends a prebuilt `Ultralytics.xcframework` (a Platform/HUB client, not on-device inference) from this repo's GitHub releases.
+The only shipped artifact is `Ultralytics.podspec`, which vends a prebuilt `Ultralytics.xcframework` (a Platform/HUB client, not on-device inference) from this repo's GitHub releases.
 
 ## Core Principles (CRITICAL)
 
